@@ -1,0 +1,2 @@
+Best Configuration,Threshold,Precision,Recall,F1 Score,False Alarms,Failures Detected,Actual FPR
+"{'n_estimators': 200, 'max_samples': 512, 'max_features': 0.8}",-0.005828512355741401,0.29846938775510207,0.6882352941176471,0.41637010676156583,275,117,18.96551724137931

@@ -1,0 +1,2 @@
+n_neighbors,distance,metric,p,Target FPR,Threshold,Validation FPR,Precision,Recall,F1 Score
+25,minkowski_p1.5,minkowski,1.5,8,1.109273035934209,8.005521048999311,0.5042735042735043,0.6982248520710059,0.5856079404466501

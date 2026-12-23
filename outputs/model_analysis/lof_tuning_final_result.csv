@@ -1,0 +1,2 @@
+Algorithm,n_neighbors,Target FPR,Threshold,Precision,Recall,F1 Score,True Negative,False Positive,False Negative,True Positive,Test FPR
+Local Outlier Factor,30,10.0,1.099852126852302,0.38412698412698415,0.711764705882353,0.49896907216494846,1256,194,49,121,13.379310344827585

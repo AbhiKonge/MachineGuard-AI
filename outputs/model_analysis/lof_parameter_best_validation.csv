@@ -1,0 +1,2 @@
+n_neighbors,leaf_size,metric,Target FPR,Threshold,Validation FPR,Precision,Recall,F1 Score
+30,45,manhattan,10,1.1015704351327806,10.006901311249138,0.45692883895131087,0.7218934911242604,0.5596330275229358

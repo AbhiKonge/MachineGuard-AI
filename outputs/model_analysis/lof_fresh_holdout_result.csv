@@ -1,0 +1,2 @@
+n_neighbors,metric,p,target_validation_fpr,threshold,validation_fpr,precision,recall,f1_score,test_fpr,true_positive,false_negative,false_positive,true_negative
+25,minkowski,1.5,8,1.1237671019745237,0.0800552104899931,0.5255813953488372,0.6647058823529411,0.587012987012987,0.0703448275862069,113,57,102,1348

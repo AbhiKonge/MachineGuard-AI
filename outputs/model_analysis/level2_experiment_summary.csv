@@ -1,0 +1,4 @@
+Experiment,Evaluation Setup,Precision,Recall,F1 Score,False Alarms,Failures Detected
+Isolation Forest Baseline,Original test split,0.3776,0.8053,0.5141,450,273
+Best Parameter Configuration,Parameter comparison test split,0.4196,0.7463,0.5372,350,253
+Validation-Based Threshold,Separate validation and test split,0.3069,0.6824,0.4234,262,116
